@@ -58,7 +58,17 @@
       body { max-width: none; padding: 0; }
       .toolbar { display: none; }
       a { color: var(--text); }
-      @page { size: letter; margin: .55in .65in; }
+      @page { size: letter; margin: .45in .55in; }
+      body { font-size: 9.5pt; line-height: 1.32; }
+      h1 { font-size: 20pt; }
+      h2 { margin: .7rem 0 .35rem; }
+      header { margin-bottom: .6rem; }
+      .entry { margin-bottom: .4rem; }
+      .links { font-size: 8.5pt; gap: 0 .9rem; }
+      .links a { padding: 0; min-height: 0; }
+      .role { margin: 0 0 .25rem; }
+      li { margin: .05rem 0; }
+      .entry p, .entry ul { margin: .1rem 0 0; }
     }
   </style>
 </head>
@@ -93,7 +103,6 @@
     </div>
     <div class="entry">
       <div class="row"><span><b>B.S., Astrophysics</b> · California State University, Northridge</span><span class="date">May 2023</span></div>
-      <p class="org">Research advisor: Dr. Luca Ricci</p>
     </div>
   </section>
 
@@ -102,10 +111,9 @@
     <div class="entry">
       <div class="row"><span><b>Graduate Researcher, Vehicle Dynamics &amp; Controls</b> · The Pennsylvania State University</span><span class="date">May 2024 – Present</span></div>
       <ul>
-        <li>Designing and building GRIP, a 9 m × 4 m × 3 m six-degree-of-freedom gravity offloading facility for satellite and ISAM testing (advisors: Dr. Puneet Singla, Dr. Roshan Eapen).</li>
-        <li>Sized the X, Y, and Z axes against motor torque, reflected inertia, gearbox, rack, and bearing limits; validated the structure with finite-element analysis.</li>
-        <li>Developed scaling criteria that map LEO, MEO, and GEO conditions onto the laboratory apparatus.</li>
-        <li>Demonstrated circular-trajectory tracking with 0.35 mm mean radial error.</li>
+        <li>Designing and building GRIP, a 9 m × 4 m × 3 m six-degree-of-freedom gravity offloading facility for satellite and ISAM testing.</li>
+        <li>Sized the X, Y, and Z axes against motor torque, reflected inertia, gearbox, rack, and bearing limits; validated the structure with FEA.</li>
+        <li>Developed scaling criteria mapping LEO, MEO, and GEO conditions onto the lab apparatus; demonstrated trajectory tracking with 0.35 mm mean radial error.</li>
         <li>M.S.: designed, machined (CNC laser, lathe, mill), and built a modular 5-DOF prototype (gantry and three-axis gimbal) that reproduced Keplerian, cislunar Lyapunov, and docking trajectories with sub-millimeter precision.</li>
       </ul>
     </div>
@@ -114,16 +122,11 @@
       <p>Three-dimensional imaging with a femtosecond laser and ultra-high-speed liquid varifocal lenses (Dr. Craig Arnold).</p>
     </div>
     <div class="entry">
-      <div class="row"><span><b>Undergraduate Researcher, Biophysics</b> · California State University, Northridge</span><span class="date">Jan 2022 – Jul 2022</span></div>
-      <p>Image- and data-analysis software for Dr. Taheri, Department of Physics and Astronomy.</p>
-    </div>
-    <div class="entry">
-      <div class="row"><span><b>Undergraduate Researcher, Astrophysics</b> · California State University, Northridge</span><span class="date">Sep 2021 – Jun 2023</span></div>
-      <p>Data analysis of protoplanetary disks (Dr. Luca Ricci).</p>
-    </div>
-    <div class="entry">
-      <div class="row"><span><b>Undergraduate Researcher, Astrophysics</b> · Los Angeles Pierce College</span><span class="date">Jan 2020 – Jun 2021</span></div>
-      <p>Prediction of neutron star rotational speeds (Dr. Dale Fields).</p>
+      <div class="row"><span><b>Undergraduate Researcher</b> · CSU Northridge and Los Angeles Pierce College</span><span class="date">Jan 2020 – Jun 2023</span></div>
+      <ul>
+        <li>Astrophysics: data analysis of protoplanetary disks (Dr. Luca Ricci, CSUN, 2021–23); neutron star rotational speeds (Dr. Dale Fields, Pierce, 2020–21).</li>
+        <li>Biophysics: image- and data-analysis software (Dr. Taheri, CSUN, 2022).</li>
+      </ul>
     </div>
   </section>
 
@@ -131,15 +134,12 @@
     <h2>Teaching and Outreach</h2>
     <div class="entry">
       <div class="row"><span><b>Graduate Teaching Assistant</b> · The Pennsylvania State University</span><span class="date">Aug 2023 – May 2024</span></div>
-      <p>Office hours, examination grading, and solution keys.</p>
     </div>
     <div class="entry">
-      <div class="row"><span><b>Academic Tutor and Teaching Assistant</b> · California State University, Northridge</span><span class="date">Sep 2017 – May 2023</span></div>
-      <p>Tutored more than 400 students, over 90% of whom achieved a final grade of A.</p>
+      <div class="row"><span><b>Academic Tutor and Teaching Assistant</b> · CSU Northridge · 400+ students, 90% earned an A</span><span class="date">Sep 2017 – May 2023</span></div>
     </div>
     <div class="entry">
-      <div class="row"><span><b>Science Communication</b> · <a href="https://www.youtube.com/channel/UCKaDFD_Q2KRrKUvGt-rLfMA">YouTube</a></span><span class="date">Jan 2020 – Present</span></div>
-      <p>Educational channel presenting physics and programming concepts.</p>
+      <div class="row"><span><b>Science Communication</b> · <a href="https://www.youtube.com/channel/UCKaDFD_Q2KRrKUvGt-rLfMA">YouTube</a> channel on physics and programming</span><span class="date">Jan 2020 – Present</span></div>
     </div>
   </section>
 
@@ -156,11 +156,7 @@
 
   <section class="keep">
     <h2>Honors and Awards</h2>
-    <ul>
-      <li>Sigma Pi Sigma, National Physics Honor Society</li>
-      <li>6th place, Kangourou della Matematica (national mathematics competition, Italy)</li>
-      <li>13th place, Olimpiadi Italiane di Astronomia (national astronomy competition, Italy)</li>
-    </ul>
+    <p>Sigma Pi Sigma physics honor society · Italian national competitions: 6th, Kangourou della Matematica; 13th, Olimpiadi di Astronomia</p>
   </section>
 </body>
 </html>
